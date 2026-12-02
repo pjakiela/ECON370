@@ -38,9 +38,9 @@
 | 11/23 | _No class: Text as Data Project Group Meetings_ |
 | 11/25 | _Thanksgiving Break_ |
 | 11/27 | _Thanksgiving Break_ |
-| 11/30 | [Analyzing Text Data](https://pjakiela.github.io/ECON370/11-dictionaries.html) |
-| 12/2 | [Lab: Analyzing Text Data](https://pjakiela.github.io/ECON370/11-dictionaries.html) |
-| 12/4 | _No class: Text as Data Project Group Meetings_ |
+| 11/30 | _No class: Text as Data Project Group Meetings_ |
+| 12/2 | [Analyzing Text Data](https://pjakiela.github.io/ECON370/11-dictionaries.html) |
+| 12/4 | [Lab: Analyzing Text Data](https://pjakiela.github.io/ECON370/11-dictionaries.html) |
 | 12/7 | _No class: Text as Data Project Group Meetings_ |
 | 12/9 | **Text as Data Project Presentations** |
 | 12/11 | **Text as Data Project Presentations** |
