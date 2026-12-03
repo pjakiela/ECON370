@@ -25,3 +25,5 @@
 <br>
 
 ## Lab  
+
+This lab uses data on all the NBER working papers in the Labor Studies and Public Economics programs. The R template for the lab is available [here](ECON370-lab11-template-2026.R).
